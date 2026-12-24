@@ -53,6 +53,7 @@ A personal HTML/CSS coffee-shop website with sections for services, menu, galler
 
 ## التواصل · Contact
 
+- [واتساب · WhatsApp](https://wa.me/963930151952)
 - [البريد الإلكتروني · Email](mailto:kaseim.kheir@gmail.com)
 - [GitHub](https://github.com/KASEIM-KHAIR)
 
