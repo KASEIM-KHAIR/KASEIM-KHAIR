@@ -1,49 +1,61 @@
-# 👋 Hi, I'm Kaseim Khair
+# Kaseim Muhammad Khair Al-Hiraki
 
-**Front-End Developer · HTML · CSS · Bootstrap · Responsive Design**
+**IT Engineering Graduate · Aspiring Front-End Developer**
 
-أبني واجهات ويب نظيفة وسريعة الاستجابة باستخدام **HTML5** و **CSS3** و **Bootstrap**، مع اهتمام خاص بالتفاصيل والتخطيط المتجاوب وتجربة المستخدم العربية.
+خريج هندسة تقنية المعلومات من جامعة الجزيرة الخاصة (2026)، ومبتدئ في تطوير الواجهات الأمامية. أعمل على بناء أساس قوي في HTML وCSS، وأتدرّب تدريجيًا من خلال تطبيقات ومشاريع شخصية. أبحث عن فرصة تدريب أو وظيفة مبتدئة أواصل فيها التعلّم واكتساب الخبرة.
 
----
-
-## 🛠️ المهارات · Skills
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-- **HTML5** — بنية دلالية ونظيفة (Semantic HTML)
-- **CSS3** — Flexbox · Grid · Media Queries · حركات `@keyframes`
-- **Bootstrap 5** — تصميم سريع ومتجاوب
-- **تصميم متجاوب** — من 360px حتى الشاشات الكبيرة
-- **Git & GitHub** — إدارة إصدارات ونشر عبر GitHub Pages
+Recent Information Technology Engineering graduate (2026) and aspiring front-end developer. I am strengthening my foundations through structured learning and practical projects, and I am seeking an internship or entry-level opportunity.
 
 ---
 
-## 🚀 المشاريع · Projects
+## المهارات الحالية · Current Foundations
+
+- **HTML وCSS** — أساسيات بناء صفحات الويب وتنسيقها، مع تطبيق عملي في مشروع شخصي.
+- **C++** — الأساسيات: المتغيرات وأنواع البيانات، الشروط، الحلقات، الدوال، الإدخال والإخراج.
+- **حلّ المشكلات والخوارزميات** — تفكير منطقي أساسي، تحليل المسألة، المخططات الانسيابية وتجزئة المشكلة.
+- **Bootstrap** — معرفة أولية بتعديل مكوّنات موجودة؛ لا أقدّمها كخبرة متقدمة.
+- **Git وGitHub Pages** — استخدمتهما لحفظ ونشر مشروع شخصي.
+
+---
+
+## التعليم · Education
+
+**بكالوريوس هندسة تقنية المعلومات** — جامعة الجزيرة الخاصة، سوريا  
+2021–2026 · المعدل العام: 76.8%
+
+## الدورات · Training
+
+- Programming Foundations — Level 1 · ProgrammingAdvices · 22 July 2026
+- Algorithms & Problem-Solving — Level 1 · ProgrammingAdvices · 29 July 2026
+- Introduction to Programming with C++ — Level 1 · ProgrammingAdvices · 1 November 2026
+
+---
+
+## مشروع شخصي · Personal Project
 
 ### ☕ دار البُنّ · Dar Al-Bunn
 
-واجهة عربية (RTL) لمقهى قهوة مختصة وتحميص على مهل — مبنية بـ **HTML5** و **CSS3** فقط، بلا JavaScript. تصميم متجاوب من 360px حتى 1440px+، حركات CSS خالصة (`@keyframes` + `prefers-reduced-motion`)، مدوّنة مستقلة، وخطوط عربية (Amiri · Cairo) وأيقونات Font Awesome محلية.
+موقع عربي تجريبي لمقهى قهوة مختصة، بنيته باستخدام HTML وCSS. يضم أقسام الخدمات والقائمة والمعرض والأسعار والفعاليات ومدوّنة مستقلة، ونشرته باستخدام GitHub Pages.
 
-[![Live Preview](https://img.shields.io/badge/Live%20Preview-dar--al--bunn-D4AF37?style=for-the-badge&logo=githubpages&logoColor=white)](https://kaseim-khair.github.io/dar-al-bunn/)
-[![Source Code](https://img.shields.io/badge/Source-dar--al--bunn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KASEIM-KHAIR/dar-al-bunn)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![No JavaScript](https://img.shields.io/badge/JavaScript-none-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+A personal HTML/CSS coffee-shop website with sections for services, menu, gallery, pricing, events, and a separate blog page.
+
+- [معاينة الموقع · Live demo](https://kaseim-khair.github.io/dar-al-bunn/)
+- [مستودع المشروع · Source repository](https://github.com/KASEIM-KHAIR/dar-al-bunn)
 
 [![دار البُنّ — الصفحة الرئيسية](https://raw.githubusercontent.com/KASEIM-KHAIR/dar-al-bunn/main/screenshots/home-desktop.jpg)](https://kaseim-khair.github.io/dar-al-bunn/)
 
 ---
 
-## 📬 التواصل · Contact
+## اللغات · Languages
 
-[![Email](https://img.shields.io/badge/Email-kaseim.kheir@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaseim.kheir@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-KASEIM--KHAIR-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KASEIM-KHAIR)
+- العربية — اللغة الأم · Native
+- الإنجليزية — مبتدئ · Beginner
+
+## التواصل · Contact
+
+- [البريد الإلكتروني · Email](mailto:kaseim.kheir@gmail.com)
+- [GitHub](https://github.com/KASEIM-KHAIR)
 
 ---
 
-<p align="center"><em>«التفاصيل الصغيرة هي ما يصنع الفرق.»</em></p>
+<p align="center"><em>أبني خبرتي خطوةً خطوة · Building my skills one step at a time</em></p>
