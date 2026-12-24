@@ -20,7 +20,7 @@ Recent Information Technology Engineering graduate (2026) and aspiring front-end
 
 ## التعليم · Education
 
-**بكالوريوس هندسة تقنية المعلومات** — جامعة الجزيرة الخاصة، سوريا  
+**هندسة تقنية المعلومات** — جامعة الجزيرة الخاصة، سوريا  
 2021–2026 · المعدل العام: 76.8%
 
 ## الدورات · Training
